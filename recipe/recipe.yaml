@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.0"
+  version: "1.2.0"
 
 package:
   name: aws-c-auth
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/awslabs/aws-c-auth/archive/v${{ version }}.tar.gz
-  sha256: faa8ac8aff348d5e69e4598a0e9a48efe049cd4410cec2a5988dcf68f6a14fd2
+  sha256: baab16c6d4b1ce0b2e77d3aef7ef2de766493e47506a78fdb198bd94d64d008e
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
